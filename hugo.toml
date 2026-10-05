@@ -1,5 +1,5 @@
 # Hugo module configuration
 [module]
   [module.hugoVersion]
-    extended = false
-    min = "0.55.0"
+    extended = true
+    min = "0.120.0"
