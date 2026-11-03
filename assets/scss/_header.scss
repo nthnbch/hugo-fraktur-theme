@@ -7,6 +7,8 @@
   padding: 16px 0;
   font-size: 16px;
   border-bottom: 1px solid var(--border);
+  position: relative;
+  z-index: 20; // keep toggle + close cross above the mobile menu overlay
 
   @include breakpoint('small') {
     padding: 24px 0;
@@ -17,6 +19,16 @@
     display: flex;
     align-items: center;
     gap: 12px;
+    width: 100%;
+    justify-content: space-between; // mobile: menu button left, theme toggle right
+
+    @include breakpoint('medium') {
+      width: auto;
+      justify-content: flex-end;
+    }
+
+    .theme-toggle { order: 2; }
+    .hamburger-trigger { order: 1; }
   }
 
   // ── Theme toggle button ─────────────────────────────────────
@@ -122,7 +134,7 @@
   &.is-active {
     border-color: transparent;
     z-index: 100;
-    color: var(--base-color);
+    color: var(--text);
 
     &:hover { opacity: 1; }
 

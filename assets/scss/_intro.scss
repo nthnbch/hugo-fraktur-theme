@@ -4,7 +4,10 @@
     margin-bottom: 64px;
   }
   h1 {
-    font-size: 165px;
+    // Fluid on mobile: scales with the viewport so it never overflows
+    font-size: clamp(48px, 17vw, 165px);
+    overflow-wrap: anywhere;
+    hyphens: auto;
     line-height: 1.1;
     margin-top: 0;
     margin-bottom: 32px;
@@ -12,7 +15,7 @@
     font-weight: 400;
     @include breakpoint('small') {
       width: 100%;
-      font-size: 165px;
+      font-size: clamp(96px, 14vw, 165px);
       line-height: 1.1;
       margin-bottom: 40px;
     }
