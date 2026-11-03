@@ -4,7 +4,7 @@ A clean, ultra-minimalist Hugo theme featuring distinctive Fraktur headings comb
 
 ![Hugo Fraktur Theme](https://raw.githubusercontent.com/nthnbch/hugo-fraktur-theme/master/images/screenshot.png)
 
-## Highlights & Features (v1.2)
+## Highlights & Features (v1.2.1)
 
 - **Strictly Black & White**: Pure monochrome palette with semantic CSS variables (`--bg`, `--text`, `--border`, `--code-bg`, `--link`).
 - **Dark & Light Modes**: 
