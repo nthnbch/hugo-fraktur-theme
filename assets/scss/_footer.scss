@@ -1,12 +1,12 @@
 // ── Footer ──────────────────────────────────────────────────
 .footer {
-  margin-top: 48px;
-  padding-top: 24px;
+  margin-top: var(--d-space-8);
+  padding-top: var(--d-space-5);
   border-top: 1px solid var(--border);
 
   @include breakpoint('small') {
-    padding-top: 32px;
-    margin-top: 64px;
+    padding-top: var(--d-space-6);
+    margin-top: var(--d-space-8);
   }
 }
 
@@ -14,14 +14,14 @@
   display: flex;
   flex-direction: row;
   flex-wrap: wrap;
-  gap: 16px;
+  gap: var(--d-space-4);
   align-items: center;
 }
 
 .social-link {
   a {
     color: var(--text);
-    font-size: 14px;
+    font-size: var(--d-text-body);
     font-weight: 400;
     font-family: var(--font-family-paragraph);
     text-transform: lowercase;
@@ -30,8 +30,8 @@
     text-decoration-thickness: 1px;
     text-decoration-color: var(--border);
     transition:
-      text-underline-offset 0.2s ease,
-      text-decoration-color 0.2s ease;
+      text-underline-offset var(--d-duration-normal) var(--d-ease-in-out),
+      text-decoration-color var(--d-duration-normal) var(--d-ease-in-out);
 
     &:hover {
       text-underline-offset: 5px;
@@ -46,12 +46,11 @@
 
 // ── Footer meta line ────────────────────────────────────────
 .footer-meta {
-  margin-top: 20px;
-  font-size: 0.8rem;
-  opacity: 0.7;
+  margin-top: var(--d-space-5);
+  font-size: var(--d-text-caption);
   color: var(--text-muted);
   font-family: var(--font-family-paragraph);
-  line-height: 1.5;
+  line-height: var(--d-leading-body);
 
   a {
     color: inherit;
@@ -60,8 +59,8 @@
     text-decoration-thickness: 1px;
     text-decoration-color: var(--border);
     transition:
-      text-underline-offset 0.2s ease,
-      text-decoration-color 0.2s ease;
+      text-underline-offset var(--d-duration-normal) var(--d-ease-in-out),
+      text-decoration-color var(--d-duration-normal) var(--d-ease-in-out);
 
     &:hover {
       text-underline-offset: 5px;

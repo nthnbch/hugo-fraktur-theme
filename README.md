@@ -4,9 +4,11 @@ A clean, ultra-minimalist Hugo theme featuring distinctive Fraktur headings comb
 
 ![Hugo Fraktur Theme](https://raw.githubusercontent.com/nthnbch/hugo-fraktur-theme/master/images/screenshot.png)
 
-## Highlights & Features (v1.2.1)
+## Highlights & Features (v1.3.0)
 
-- **Strictly Black & White**: Pure monochrome palette with semantic CSS variables (`--bg`, `--text`, `--border`, `--code-bg`, `--link`).
+- **Dominium design system**: the theme now follows the public [Dominium design system](https://github.com/nthnbch/dominium_design-system): `--d-*` tokens (`assets/scss/_tokens.scss`), Fibonacci spacing and radii, a golden-ratio type scale, line height 1.618, and pure greys with zero hue. Blackletter is now reserved for the brand title; every other heading uses Inter.
+
+- **Strictly Black & White**: Pure monochrome palette with semantic CSS variables (`--bg`, `--text`, `--border`, `--code-bg`, `--link`), mapped on the Dominium tokens. Syntax highlighting is greyscale too.
 - **Dark & Light Modes**: 
   - Automatically respects user's OS preference (`prefers-color-scheme`).
   - Interactive header toggle with persistent `localStorage` storage and 0 FOUC (no flash of wrong theme).
