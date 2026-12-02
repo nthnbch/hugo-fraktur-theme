@@ -3,22 +3,22 @@
   display: flex;
   justify-content: space-between;
   align-items: center;
-  margin-bottom: 24px;
-  padding: 16px 0;
-  font-size: 16px;
+  margin-bottom: var(--d-space-5);
+  padding: var(--d-space-4) 0;
+  font-size: var(--d-text-body);
   border-bottom: 1px solid var(--border);
   position: relative;
   z-index: 20; // keep toggle + close cross above the mobile menu overlay
 
   @include breakpoint('small') {
-    padding: 24px 0;
-    margin-bottom: 32px;
+    padding: var(--d-space-5) 0;
+    margin-bottom: var(--d-space-6);
   }
 
   .header-right {
     display: flex;
     align-items: center;
-    gap: 12px;
+    gap: var(--d-space-3);
     width: 100%;
     justify-content: space-between; // mobile: menu button left, theme toggle right
 
@@ -38,11 +38,14 @@
     border-radius: var(--border-radius-small);
     color: var(--text);
     cursor: pointer;
-    padding: 6px;
+    padding: var(--d-space-2);
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    transition: opacity 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
+    transition:
+      opacity var(--d-duration-normal) var(--d-ease-in-out),
+      border-color var(--d-duration-normal) var(--d-ease-in-out),
+      transform var(--d-duration-normal) var(--d-ease-in-out);
     line-height: 1;
 
     &:hover {
@@ -72,13 +75,13 @@
   a.header-logo {
     font-weight: 500;
     text-transform: lowercase;
-    margin-right: 24px;
+    margin-right: var(--d-space-5);
     color: var(--text);
     letter-spacing: 0.5px;
     font-family: var(--font-family-heading);
-    font-size: 33px;
+    font-size: var(--d-space-6); // 34px, Fibonacci
     text-decoration: none;
-    transition: opacity 0.2s ease;
+    transition: opacity var(--d-duration-normal) var(--d-ease-in-out);
 
     &:hover {
       opacity: 0.65;
@@ -110,7 +113,7 @@
   border-top: 2px solid;
   border-bottom: 2px solid;
   font-size: 0;
-  transition: all 0.25s ease-in-out;
+  transition: all var(--d-duration-normal) var(--d-ease-in-out);
   color: var(--text);
 
   &:before,
@@ -124,7 +127,7 @@
     left: 50%;
     background: currentColor;
     transform: translate(-50%, -50%);
-    transition: transform 0.25s ease-in-out;
+    transition: transform var(--d-duration-normal) var(--d-ease-in-out);
   }
 
   &:hover {

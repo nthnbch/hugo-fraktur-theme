@@ -1,0 +1,118 @@
+// ============================================================
+// Dominium design tokens (subset used by this theme)
+// Source of truth: dominium_design-system/tokens/tokens.css
+// Pure black & white (no hue) · Fibonacci spacing/radii · φ type scale
+// Do not hard-code colors or sizes elsewhere: use these tokens.
+// ============================================================
+
+// Theme-dependent values, shared by the explicit dark attribute
+// and the system preference fallback.
+@mixin dominium-dark {
+  --d-bg:           #0a0a0a;
+  --d-fg:           #f5f5f5;
+  --d-card-bg:      #141414;
+  --d-card-border:  #2e2e2e;
+  --d-border:       #2e2e2e;
+  --d-input-border: #404040;
+  --d-muted-fg:     #a3a3a3;
+  --d-subtle-bg:    #141414;
+
+  --d-shadow-sm: 0 1px 3px 0 rgba(0, 0, 0, 0.4), 0 1px 2px -1px rgba(0, 0, 0, 0.4);
+  --d-shadow-md: 0 4px 8px -2px rgba(0, 0, 0, 0.5), 0 2px 4px -2px rgba(0, 0, 0, 0.4);
+  --d-shadow-lg: 0 10px 20px -4px rgba(0, 0, 0, 0.6), 0 4px 8px -4px rgba(0, 0, 0, 0.4);
+  --d-shadow-xl: 0 20px 30px -8px rgba(0, 0, 0, 0.7);
+}
+
+:root {
+  // Grey ramp (zero hue)
+  --d-neutral-50:  #fafafa;
+  --d-neutral-100: #f4f4f4;
+  --d-neutral-200: #e5e5e5;
+  --d-neutral-300: #d4d4d4;
+  --d-neutral-400: #a3a3a3;
+  --d-neutral-500: #737373;
+  --d-neutral-600: #525252;
+  --d-neutral-700: #2e2e2e;
+  --d-neutral-800: #1a1a1a;
+  --d-neutral-900: #0d0d0d;
+
+  // Red: danger / recording only
+  --d-danger: #ef4444;
+
+  // Light theme
+  --d-bg:           var(--d-neutral-50);
+  --d-fg:           var(--d-neutral-900);
+  --d-card-bg:      #ffffff;
+  --d-card-border:  var(--d-neutral-200);
+  --d-border:       var(--d-neutral-200);
+  --d-input-border: var(--d-neutral-300);
+  --d-muted-fg:     var(--d-neutral-500);
+  --d-subtle-bg:    var(--d-neutral-100);
+
+  // φ: source of every proportion
+  --d-phi: 1.618033988749895;
+
+  // Spacing: Fibonacci
+  --d-space-1: 3px;
+  --d-space-2: 5px;
+  --d-space-3: 8px;
+  --d-space-4: 13px;
+  --d-space-5: 21px;
+  --d-space-6: 34px;
+  --d-space-8: 55px;
+  --d-space-10: 89px;
+  --d-space-12: 144px;
+  --d-space-16: 233px;
+
+  // Radii: Fibonacci
+  --d-radius-sm:   5px;
+  --d-radius-lg:   13px;
+  --d-radius-2xl:  21px;
+  --d-radius-3xl:  34px;
+  --d-radius-full: 9999px;
+
+  // Shadows
+  --d-shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+  --d-shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+  --d-shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+  --d-shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+
+  // Typography
+  --d-font-display: 'UnifrakturCook', 'UnifrakturMaguntia', serif;
+  --d-font-sans:    'Inter', system-ui, -apple-system, sans-serif;
+  --d-font-mono:    'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  // Golden type scale: 1rem × φ^(n/4)
+  --d-text-hero:    2.618rem;  // φ²
+  --d-text-section: 1.618rem;  // φ
+  --d-text-card:    1.272rem;  // √φ
+  --d-text-long:    1.128rem;  // φ^(1/4), long-form reading
+  --d-text-body:    0.887rem;
+  --d-text-caption: 0.786rem;
+  --d-leading-body:  1.618;
+  --d-leading-title: 1.15;
+
+  // Motion
+  --d-duration-fast:   100ms;
+  --d-duration-normal: 200ms;
+  --d-duration-moderate: 300ms;
+  --d-ease-in-out: cubic-bezier(0.4, 0, 0.2, 1);
+
+  // Layout: columns 1 : φ
+  --d-columns-golden: 1fr 1.618fr;
+}
+
+[data-theme="dark"] { @include dominium-dark; }
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) { @include dominium-dark; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
