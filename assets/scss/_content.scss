@@ -26,8 +26,8 @@ h3 {
   margin-top: var(--d-space-5);
   margin-bottom: var(--d-space-4);
   color: var(--text);
-  font-family: var(--d-font-sans);
-  font-weight: 800;
+  font-family: var(--font-family-heading);
+  font-weight: 400;
   line-height: var(--d-leading-title);
 }
 
@@ -65,7 +65,7 @@ ul {
   h1 {
     font-size: var(--d-text-hero);
     line-height: var(--d-leading-title);
-    font-weight: 800;
+    font-weight: 700;
     margin-top: var(--d-space-6);
     margin-bottom: var(--d-space-5);
     &:first-of-type { margin-top: 0; }
@@ -75,6 +75,7 @@ ul {
     font-size: var(--d-text-section);
     line-height: var(--d-leading-title);
     font-weight: 800;
+    font-family: var(--font-family-paragraph);
     margin-top: var(--d-space-6);
     margin-bottom: var(--d-space-5);
     &:first-of-type { margin-top: 0; }
@@ -84,6 +85,7 @@ ul {
     font-size: var(--d-text-card);
     line-height: var(--d-leading-title);
     font-weight: 700;
+    font-family: var(--font-family-paragraph);
     margin-top: var(--d-space-6);
     margin-bottom: var(--d-space-5);
   }

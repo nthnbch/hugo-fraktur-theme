@@ -1,8 +1,8 @@
 .contact-page {
   .contact-title {
     font-size: var(--d-text-hero);
-    font-family: var(--d-font-sans);
-    font-weight: 800;
+    font-family: var(--font-family-heading);
+    font-weight: 400;
     line-height: var(--d-leading-title);
     margin-top: 0;
     margin-bottom: var(--d-space-5);
@@ -59,9 +59,9 @@
   }
 
   .contact-social-name {
-    font-family: var(--d-font-sans);
+    font-family: var(--font-family-heading);
     font-size: var(--d-text-card);
-    font-weight: 700;
+    font-weight: 400;
     color: var(--on-surface);
     flex-shrink: 0;
   }

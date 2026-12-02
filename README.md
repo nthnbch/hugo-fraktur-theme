@@ -6,7 +6,7 @@ A clean, ultra-minimalist Hugo theme featuring distinctive Fraktur headings comb
 
 ## Highlights & Features (v1.3.0)
 
-- **Dominium design system**: the theme now follows the public [Dominium design system](https://github.com/nthnbch/dominium_design-system): `--d-*` tokens (`assets/scss/_tokens.scss`), Fibonacci spacing and radii, a golden-ratio type scale, line height 1.618, and pure greys with zero hue. Blackletter is now reserved for the brand title; every other heading uses Inter.
+- **Dominium design system**: the theme now follows the public [Dominium design system](https://github.com/nthnbch/dominium_design-system): `--d-*` tokens (`assets/scss/_tokens.scss`), Fibonacci spacing and radii, a golden-ratio type scale, line height 1.618, and pure greys with zero hue. Blackletter (UnifrakturCook) stays on titles; section headings and body text use Inter.
 
 - **Strictly Black & White**: Pure monochrome palette with semantic CSS variables (`--bg`, `--text`, `--border`, `--code-bg`, `--link`), mapped on the Dominium tokens. Syntax highlighting is greyscale too.
 - **Dark & Light Modes**: 
