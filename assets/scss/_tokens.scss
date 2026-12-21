@@ -1,6 +1,6 @@
 // ============================================================
 // Dominium design tokens (subset used by this theme)
-// Source of truth: dominium_design-system/tokens/tokens.css
+// Source of truth: dominium_design-system v2 (tokens/dominium.tokens.json), WCAG 2.2 AA
 // Pure black & white (no hue) · Fibonacci spacing/radii · φ type scale
 // Do not hard-code colors or sizes elsewhere: use these tokens.
 // ============================================================
@@ -13,8 +13,9 @@
   --d-card-bg:      #141414;
   --d-card-border:  #2e2e2e;
   --d-border:       #2e2e2e;
-  --d-input-border: #404040;
+  --d-input-border: #757575;
   --d-muted-fg:     #a3a3a3;
+  --d-danger:       #f87171;
   --d-subtle-bg:    #141414;
 
   --d-shadow-sm: 0 1px 3px 0 rgba(0, 0, 0, 0.4), 0 1px 2px -1px rgba(0, 0, 0, 0.4);
@@ -36,8 +37,8 @@
   --d-neutral-800: #1a1a1a;
   --d-neutral-900: #0d0d0d;
 
-  // Red: danger / recording only
-  --d-danger: #ef4444;
+  // Red: danger / recording only (text colour, >= 4.5:1)
+  --d-danger: #b91c1c;
 
   // Light theme
   --d-bg:           var(--d-neutral-50);
@@ -45,8 +46,8 @@
   --d-card-bg:      #ffffff;
   --d-card-border:  var(--d-neutral-200);
   --d-border:       var(--d-neutral-200);
-  --d-input-border: var(--d-neutral-300);
-  --d-muted-fg:     var(--d-neutral-500);
+  --d-input-border: #858585;          // >= 3:1 (WCAG 1.4.11)
+  --d-muted-fg:     #6b6b6b;          // >= 4.5:1 on every surface
   --d-subtle-bg:    var(--d-neutral-100);
 
   // φ: source of every proportion
@@ -93,9 +94,10 @@
   --d-leading-title: 1.15;
 
   // Motion
-  --d-duration-fast:   100ms;
-  --d-duration-normal: 200ms;
-  --d-duration-moderate: 300ms;
+  // Motion: Fibonacci milliseconds
+  --d-duration-fast:   144ms;
+  --d-duration-normal: 233ms;
+  --d-duration-moderate: 377ms;
   --d-ease-in-out: cubic-bezier(0.4, 0, 0.2, 1);
 
   // Layout: columns 1 : φ
