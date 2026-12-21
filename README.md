@@ -17,7 +17,9 @@ A clean, ultra-minimalist Hugo theme featuring distinctive Fraktur headings comb
   - **Inter Variable** (`InterVariable.woff2`, `InterVariable-Italic.woff2`) for crisp, readable body text.
   - Zero external calls (no Google Fonts tracking, GDPR/FADP compliant, works fully offline).
 - **Frictionless Link Hover**: Subtle animated text underline offset on hover for an ultra-clean feel.
-- **Configurable Footer**: Customizable theme attribution (`themeName`, `themeRepo`) and optional build metadata.
+- **Sticky Header**: The top menu stays in view while scrolling long pages, on desktop and mobile.
+- **Built-in 404 Page**: A `lost.` error page in the theme's style, `noindex` and without canonical. On Apache, point to it with `ErrorDocument 404 /404.html` in `static/.htaccess`.
+- **Configurable Footer**: Customizable theme attribution (`themeName`, `themeRepo`), design system credit (`designSystemName`, `designSystemRepo`, hide it with `showDesignSystem = false`) and optional build metadata.
 - **No Pagination / No Taxonomies Bloat**: Designed for focused, long-form reading and clear chronological lists.
 - **SEO & Structured Data**: Built-in Open Graph, Twitter Cards, Schema.org Person metadata, and semantic HTML5.
 - **Performance & Privacy**: Zero tracking, minimal CSS/JS footprint (<15 KB total assets).
@@ -85,6 +87,10 @@ disableKinds = ["taxonomy", "term"]
   # Configurable footer theme attribution
   themeName = "Fraktur"
   themeRepo = "https://github.com/nthnbch/hugo-fraktur-theme"
+  # Footer: "Design system: Dominium" (set showDesignSystem = false to hide it)
+  showDesignSystem = true
+  designSystemName = "Dominium"
+  designSystemRepo = "https://github.com/nthnbch/dominium_design-system"
   
   # Optional build info in footer (e.g. "100/100 Lighthouse")
   # buildTime = "100/100 Lighthouse"

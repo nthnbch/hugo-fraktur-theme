@@ -7,8 +7,17 @@
   padding: var(--d-space-4) 0;
   font-size: var(--d-text-body);
   border-bottom: 1px solid var(--border);
-  position: relative;
+  // Sticky: the menu stays in view while scrolling long pages
+  position: sticky;
+  top: 0;
+  background-color: var(--bg);
   z-index: 20; // keep toggle + close cross above the mobile menu overlay
+
+  // Mobile menu open: let the overlay show through, no separate band on top
+  .lock-scroll & {
+    background-color: transparent;
+    border-bottom-color: transparent;
+  }
 
   @include breakpoint('small') {
     padding: var(--d-space-5) 0;
