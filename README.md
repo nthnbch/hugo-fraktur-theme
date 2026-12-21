@@ -1,8 +1,27 @@
-# Hugo Fraktur Theme
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="images/icon-dark.png">
+    <img src="images/icon-light.png" alt="Hugo Fraktur icon: a blackletter f" width="96" height="96">
+  </picture>
+</p>
+
+<h1 align="center">Hugo Fraktur Theme</h1>
 
 A clean, ultra-minimalist Hugo theme featuring distinctive Fraktur headings combined with modern Inter typography. Strictly Black & White, zero external dependencies, self-hosted variable fonts, native dark/light mode with toggle, and frictionless typography.
 
-![Hugo Fraktur Theme](https://raw.githubusercontent.com/nthnbch/hugo-fraktur-theme/master/images/screenshot.png)
+<p align="center">
+  <img src="images/desktop-light.png" alt="Hugo Fraktur on desktop, light mode: home page" width="49%">
+  <img src="images/desktop-dark.png" alt="Hugo Fraktur on desktop, dark mode: blog list" width="49%">
+</p>
+
+<p align="center">
+  <img src="images/mobile-light-home.png" alt="Hugo Fraktur on mobile, light mode: home page" width="24%">
+  <img src="images/mobile-dark-blog.png" alt="Hugo Fraktur on mobile, dark mode: blog list" width="24%">
+  <img src="images/mobile-light-projects.png" alt="Hugo Fraktur on mobile, light mode: projects page" width="24%">
+  <img src="images/mobile-dark-projects.png" alt="Hugo Fraktur on mobile, dark mode: projects page" width="24%">
+</p>
+
+<p align="center"><sub>Live demo: <a href="https://nathan.swiss">nathan.swiss</a></sub></p>
 
 ## Highlights & Features (v1.5.0)
 
