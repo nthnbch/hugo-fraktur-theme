@@ -15,6 +15,11 @@
     Built with <a href="https://gohugo.io" target="_blank" rel="noopener">Hugo</a>
     &bull;
     Theme:&nbsp;<a href="{{ .Site.Params.themeRepo | default "https://github.com/nthnbch/hugo-fraktur-theme" }}" target="_blank" rel="noopener">{{ .Site.Params.themeName | default "Fraktur" }}</a>
+    {{- $ds := .Site.Params.designSystemName | default "Dominium" }}
+    {{- if ne .Site.Params.showDesignSystem false }}
+    &bull;
+    Design system:&nbsp;<a href="{{ .Site.Params.designSystemRepo | default "https://github.com/nthnbch/dominium_design-system" }}" target="_blank" rel="noopener">{{ $ds }}</a>
+    {{- end }}
     {{- with .Site.Params.buildTime }}
     &bull; {{ . }}
     {{- end }}

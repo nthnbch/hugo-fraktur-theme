@@ -1,0 +1,15 @@
+{{ define "title" }}Page not found — {{ .Site.Title }}{{ end }}
+{{ define "body_classes" }}page-default-single{{ end }}
+
+{{ define "main" }}
+<article>
+  <div class="intro">
+    <h1>lost.</h1>
+  </div>
+
+  <div class="content">
+    <p>This page doesn't exist, or doesn't anymore. Error 404.</p>
+    <p>You can head back <a href="{{ "/" | relURL }}">home</a>{{ with site.GetPage "/posts" }} or read the <a href="{{ .RelPermalink }}">blog</a>{{ end }}.</p>
+  </div>
+</article>
+{{ end }}

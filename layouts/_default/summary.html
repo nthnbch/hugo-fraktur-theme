@@ -1,5 +1,5 @@
-<div class="summary">
-  <div class="summary-date">{{ dateFormat "Jan 2, 2006" .Date }}</div>
+<article class="summary">
+  <div class="summary-date"><time datetime="{{ .Date.Format "2006-01-02T15:04:05Z07:00" }}">{{ dateFormat "Jan 2, 2006" .Date }}</time></div>
   <h2 class="summary-title"><a href="{{ .RelPermalink }}">{{ .Title }}</a></h2>
   <p class="summary-description">{{ .Params.description }}</p>
-</div>
+</article>
