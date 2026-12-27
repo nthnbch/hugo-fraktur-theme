@@ -23,7 +23,7 @@ A clean, ultra-minimalist Hugo theme featuring distinctive Fraktur headings comb
 
 <p align="center"><sub>Live demo: <a href="https://nathan.swiss">nathan.swiss</a></sub></p>
 
-## Highlights & Features (v1.5.0)
+## Highlights & Features (v1.6.0)
 
 - **Dominium design system**: the theme now follows the public [Dominium design system](https://github.com/nthnbch/dominium_design-system): `--d-*` tokens (`assets/scss/_tokens.scss`), Fibonacci spacing and radii, a golden-ratio type scale, line height 1.618, and pure greys with zero hue. Blackletter (UnifrakturCook) stays on titles; section headings and body text use Inter.
 
@@ -37,6 +37,7 @@ A clean, ultra-minimalist Hugo theme featuring distinctive Fraktur headings comb
   - Zero external calls (no Google Fonts tracking, GDPR/FADP compliant, works fully offline).
 - **Frictionless Link Hover**: Subtle animated text underline offset on hover for an ultra-clean feel.
 - **Sticky Header**: The top menu stays in view while scrolling long pages, on desktop and mobile.
+- **Accessible Navigation**: skip link, semantic landmarks, current page announced, visible keyboard focus, and a mobile menu that works with a keyboard and a screen reader (focus moves into it, `Escape` closes it, the page behind is inert). Syntax highlighting meets the WCAG AA contrast ratio in light and dark.
 - **Built-in 404 Page**: A `lost.` error page in the theme's style, `noindex` and without canonical. On Apache, point to it with `ErrorDocument 404 /404.html` in `static/.htaccess`.
 - **Configurable Footer**: Customizable theme attribution (`themeName`, `themeRepo`), design system credit (`designSystemName`, `designSystemRepo`, hide it with `showDesignSystem = false`) and optional build metadata.
 - **No Pagination / No Taxonomies Bloat**: Designed for focused, long-form reading and clear chronological lists.

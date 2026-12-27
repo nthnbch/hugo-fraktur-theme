@@ -106,6 +106,38 @@ body {
   }
 }
 
+// ── Keyboard focus and skip link ─────────────────────────────
+:focus-visible {
+  outline: 2px solid var(--text);
+  outline-offset: var(--d-space-1);
+}
+
+#main-content:focus {
+  outline: none; // focus target of the skip link, not a control
+}
+
+.skip-link {
+  position: fixed;
+  top: var(--d-space-3);
+  left: var(--d-space-3);
+  z-index: 30; // above the sticky header
+  padding: var(--d-space-3) var(--d-space-4);
+  background: var(--bg);
+  color: var(--text);
+  border: 1px solid var(--outline);
+  border-radius: var(--border-radius-small);
+
+  &:not(:focus) {
+    clip-path: inset(50%);
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    border: 0;
+    overflow: hidden;
+    white-space: nowrap;
+  }
+}
+
 .wrapper {
   max-width: 1000px;
   margin: 0 auto;
