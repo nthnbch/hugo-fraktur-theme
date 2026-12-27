@@ -82,11 +82,14 @@
 {{ if eq .Site.Params.addFrame true }}{{ $themeStyle = $themeStyle | append "frame" }}{{ end }}
 
 <body class='page{{ delimit $themeStyle " " }} {{ block "body_classes" . }}{{ end }}'>
+  <a class="skip-link" href="#main-content">Skip to content</a>
   {{ partial "menu-main-mobile.html" . }}
   <div id="wrapper" class="wrapper">
     {{ partial "header.html" . }}
-    {{ block "main" . }}
-    {{ end }}
+    <main id="main-content" tabindex="-1">
+      {{ block "main" . }}
+      {{ end }}
+    </main>
     {{ partial "footer.html" . }}
   </div>
 
