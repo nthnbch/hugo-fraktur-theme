@@ -39,6 +39,7 @@ A clean, ultra-minimalist Hugo theme featuring distinctive Fraktur headings comb
 - **Sticky Header**: The top menu stays in view while scrolling long pages, on desktop and mobile.
 - **Accessible Navigation**: skip link, semantic landmarks, current page announced, visible keyboard focus, and a mobile menu that works with a keyboard and a screen reader (focus moves into it, `Escape` closes it, the page behind is inert). Syntax highlighting meets the WCAG AA contrast ratio in light and dark.
 - **Built-in 404 Page**: A `lost.` error page in the theme's style, `noindex` and without canonical. On Apache, point to it with `ErrorDocument 404 /404.html` in `static/.htaccess`.
+- **Default Favicon**: A DominiumFraktur icon set ships with the theme. To use your own, put files with the same names in your site's `static/` folder, or override `layouts/partials/favicon.html`.
 - **Configurable Footer**: Customizable theme attribution (`themeName`, `themeRepo`), design system credit (`designSystemName`, `designSystemRepo`, hide it with `showDesignSystem = false`) and optional build metadata.
 - **No Pagination / No Taxonomies Bloat**: Designed for focused, long-form reading and clear chronological lists.
 - **SEO & Structured Data**: Built-in Open Graph, Twitter Cards, Schema.org Person metadata, and semantic HTML5.
