@@ -21,9 +21,9 @@ A clean, ultra-minimalist Hugo theme featuring distinctive Fraktur headings comb
   <img src="images/mobile-dark-projects.png" alt="Hugo Fraktur on mobile, dark mode: projects page" width="24%">
 </p>
 
-<p align="center"><sub>Live demo: <a href="https://nathan.swiss">nathan.swiss</a></sub></p>
+<p align="center"><sub>Live demo: <a href="https://nathan.swiss">nathan.swiss</a> · On Hugo Themes: <a href="https://themes.gohugo.io/themes/hugo-fraktur-theme/">themes.gohugo.io</a></sub></p>
 
-## Highlights & Features (v1.7.0)
+## Highlights & Features (v1.7.1)
 
 - **Dominium design system**: the theme now follows the public [Dominium design system](https://github.com/nthnbch/dominium_design-system): `--d-*` tokens (`assets/scss/_tokens.scss`), Fibonacci spacing and radii, a golden-ratio type scale, line height 1.618, and pure greys with zero hue. Blackletter (DominiumFraktur) stays on titles; section headings and body text use Inter.
 
@@ -47,6 +47,7 @@ A clean, ultra-minimalist Hugo theme featuring distinctive Fraktur headings comb
 ## Demo
 
 - Live demo: [nathan.swiss](https://nathan.swiss)
+- Hugo Themes page: [themes.gohugo.io/themes/hugo-fraktur-theme](https://themes.gohugo.io/themes/hugo-fraktur-theme/)
 
 ---
 

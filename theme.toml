@@ -6,7 +6,7 @@ homepage = "https://github.com/nthnbch/hugo-fraktur-theme"
 demosite = "https://nathan.swiss"
 min_version = "0.120.0"
 
-tags = ["blog", "minimalist", "responsive", "clean", "fraktur", "typography", "dark-mode"]
+tags = ["blog", "minimalist", "responsive", "clean", "fraktur", "typography", "dark mode", "personal", "portfolio"]
 features = ["blog", "seo", "responsive", "minimalist", "typography", "accessible", "dark-mode", "light-mode"]
 
 [author]
