@@ -23,7 +23,7 @@ A clean, ultra-minimalist Hugo theme featuring distinctive Fraktur headings comb
 
 <p align="center"><sub>Live demo: <a href="https://nathan.swiss">nathan.swiss</a></sub></p>
 
-## Highlights & Features (v1.6.0)
+## Highlights & Features (v1.7.0)
 
 - **Dominium design system**: the theme now follows the public [Dominium design system](https://github.com/nthnbch/dominium_design-system): `--d-*` tokens (`assets/scss/_tokens.scss`), Fibonacci spacing and radii, a golden-ratio type scale, line height 1.618, and pure greys with zero hue. Blackletter (DominiumFraktur) stays on titles; section headings and body text use Inter.
 
@@ -32,7 +32,7 @@ A clean, ultra-minimalist Hugo theme featuring distinctive Fraktur headings comb
   - Automatically respects user's OS preference (`prefers-color-scheme`).
   - Interactive header toggle with persistent `localStorage` storage and 0 FOUC (no flash of wrong theme).
 - **100% Self-Hosted Fonts**:
-  - **DominiumFraktur** for headings, brand logo, and title elements.
+  - **DominiumFraktur** for headings, brand logo, and title elements: UnifrakturCook with one crack in every letter, digit and `&`, each in a different place (SIL OFL 1.1).
   - **Inter Variable** (`InterVariable.woff2`, `InterVariable-Italic.woff2`) for crisp, readable body text.
   - Zero external calls (no Google Fonts tracking, GDPR/FADP compliant, works fully offline).
 - **Frictionless Link Hover**: Subtle animated text underline offset on hover for an ultra-clean feel.
