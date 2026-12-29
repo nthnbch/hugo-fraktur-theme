@@ -23,7 +23,7 @@ A clean, ultra-minimalist Hugo theme featuring distinctive Fraktur headings comb
 
 <p align="center"><sub>Live demo: <a href="https://nathan.swiss">nathan.swiss</a> · On Hugo Themes: <a href="https://themes.gohugo.io/themes/hugo-fraktur-theme/">themes.gohugo.io</a></sub></p>
 
-## Highlights & Features (v1.7.5)
+## Highlights & Features (v1.7.6)
 
 - **Dominium design system**: the theme now follows the public [Dominium design system](https://github.com/nthnbch/dominium_design-system): `--d-*` tokens (`assets/scss/_tokens.scss`), Fibonacci spacing and radii, a golden-ratio type scale, line height 1.618, and pure greys with zero hue. Blackletter (DominiumFraktur) stays on titles; section headings and body text use Inter.
 
